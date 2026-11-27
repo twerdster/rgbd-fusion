@@ -35,6 +35,19 @@ dependency versions and retains only generated synthetic outputs. See the
 [actual workflow runs](https://github.com/twerdster/rgbd-fusion/actions/workflows/validate.yml)
 for job status. Windows, browser, mobile and GPU execution are not established.
 
+[Run 46063188550](https://github.com/twerdster/rgbd-fusion/actions/runs/46063188550)
+passed all three jobs for source commit `b850280`:
+
+| CI target | Python | NumPy / SciPy / Pillow | Result |
+| --- | --- | --- | --- |
+| Ubuntu | 3.10.22 | 2.2.6 / 1.15.3 / 12.3.0 | 48 cases and demo passed |
+| Ubuntu | 3.12.16 | 2.5.5 / 1.18.1 / 13.0.0 | 48 cases and demo passed |
+| macOS | 3.12 | 2.5.5 / 1.18.1 / 13.0.0 | 48 cases and demo passed |
+
+Each job installed the package, passed dependency checks and retained its
+synthetic outputs. Cross-platform floating-point outputs differ slightly;
+passing the numerical tolerances does not imply bit-identical results.
+
 ## Synthetic depth errors
 
 The default demo is one analytic 48×40 diffuse surface, with 1,283 selected
