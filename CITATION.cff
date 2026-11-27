@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Cite the original paper for the research method; identify this independent reference separately when reporting software experiments."
+title: "RGBD-Fusion independent Python reference"
+type: software
+version: 0.1.0
+date-released: '2026-11-27'
+authors:
+  - family-names: Wetzler
+    given-names: Aaron
+repository-code: 'https://github.com/twerdster/rgbd-fusion'
+preferred-citation:
+  type: conference-paper
+  title: 'RGBD-Fusion: Real-Time High Precision Depth Recovery'
+  authors:
+    - family-names: Or-El
+      given-names: Roy
+    - family-names: Rosman
+      given-names: Guy
+    - family-names: Wetzler
+      given-names: Aaron
+    - family-names: Kimmel
+      given-names: Ron
+    - family-names: Bruckstein
+      given-names: Alfred M.
+  collection-title: 'IEEE Conference on Computer Vision and Pattern Recognition (CVPR)'
+  year: 2015
+  url: 'https://royorel.github.io/rgbd_fusion.html'

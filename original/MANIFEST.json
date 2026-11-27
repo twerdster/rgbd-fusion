@@ -1,0 +1,100 @@
+{
+  "paper": "RGBD-Fusion: Real-Time High Precision Depth Recovery (CVPR2015)",
+  "upstream_page": "https://royorel.github.io/rgbd_fusion.html",
+  "upstream_archive": "https://royorel.github.io/projectpage/rgbd_fusion.zip",
+  "archive_sha256": "2b2b9eb8cc6deac7b21d76cf5a1a5b0f6618067dd61e73e52eb281f06ea34cc0",
+  "archive_bytes": 2539802,
+  "original_code_not_redistributed": true,
+  "files": [
+    {
+      "path": "prepare_data.m",
+      "bytes": 3146,
+      "sha256": "a4ab3304d8e58131da8098276e9bc7d0b3223afaac63ee803811df23e97c71cd"
+    },
+    {
+      "path": "refine_surface.p",
+      "bytes": 1171,
+      "sha256": "3d1d605599332bbad5df03d7ccebc918f5faf7b0a19b9dc2118517f060b3c9aa"
+    },
+    {
+      "path": "rgbd_fusion.p",
+      "bytes": 336,
+      "sha256": "e6594aaebfb7f38307b0fc6a8d67510782c9dd748977aff59d965b3efb41e94b"
+    },
+    {
+      "path": "runme.m",
+      "bytes": 2616,
+      "sha256": "4898973138ead5215f9e85c4d3f5c1a150ec21141f2af95199162cfecff73327"
+    },
+    {
+      "path": "data/cheeseburger_calib.mat",
+      "bytes": 192,
+      "sha256": "8b0813b55ca17954905751ecc586fc68437ce40061b9b0fc3a7b7e06111b9ea0"
+    },
+    {
+      "path": "data/cheeseburger_color.tif",
+      "bytes": 456686,
+      "sha256": "93305e9cc03bef8772017f01536b5754156dc591e7a55988ba0ba6949999f9ce"
+    },
+    {
+      "path": "data/cheeseburger_depth.mat",
+      "bytes": 1910775,
+      "sha256": "da7c3abeef6a0018396928917f50d883131c8c40ee55a5b03be6d18b4205e4f1"
+    },
+    {
+      "path": "data/cheeseburger_mask.mat",
+      "bytes": 3568,
+      "sha256": "cdfff03a251f60f8aa3c88a562467044fb0e97f6ed49030e09460d2015d2e76c"
+    },
+    {
+      "path": "data/mannequin_calib.mat",
+      "bytes": 211,
+      "sha256": "fda2c6972e9d7a778acf095b166486a6a0e6eb2302cf3030e832b5f6f24cac7c"
+    },
+    {
+      "path": "data/mannequin_color.tif",
+      "bytes": 188130,
+      "sha256": "b9493de1b457ac1f2d37ff5a3714d01005cf8a79a5654f4a3b8518210a5d0a03"
+    },
+    {
+      "path": "data/mannequin_depth.mat",
+      "bytes": 37970,
+      "sha256": "18ed1745e5b6dafac797e7948a960218db5a5923f8f65e72bb11c9c78c7358b4"
+    },
+    {
+      "path": "data/mannequin_mask.mat",
+      "bytes": 3631,
+      "sha256": "8f0359ff76766137e2f10aca91b367cb1ee8c89bc5530870da303bfe07e64d42"
+    },
+    {
+      "path": "back_project.m",
+      "bytes": 608,
+      "sha256": "24820b286dbaaf166c65f2a6914bddd4ff573bd0c68fde6e36f21693a7e4b2bf"
+    },
+    {
+      "path": "bfilter2.p",
+      "bytes": 936,
+      "sha256": "d88bae77ffedf81e91b148cfddb858f512bf11d34ae0c4aa752729827f48c980"
+    },
+    {
+      "path": "correct_all_black.m",
+      "bytes": 270,
+      "sha256": "b5f8c17e3505378b42a5428ca1c83a54bcd0643b5547f76d34fcbdc63917d7f6"
+    },
+    {
+      "path": "estimate_albedo_and_specularities.p",
+      "bytes": 1002,
+      "sha256": "e7d4a4944e768fcf88a3bae6cbe59e49d22e03eb1fc76b4b84c0339618c15a25"
+    },
+    {
+      "path": "estimate_normals.p",
+      "bytes": 167,
+      "sha256": "112a7d38363e6ec35b8e1a58deb4f5fd6457b2e3cf3e7c0e532ab6caf04a7c05"
+    },
+    {
+      "path": "estimate_shading.p",
+      "bytes": 480,
+      "sha256": "6f0e7c73fdc0866a23a6b5c7ad492f53ed8910e7b15d5b878f9682bf0d9d71cb"
+    }
+  ]
+}

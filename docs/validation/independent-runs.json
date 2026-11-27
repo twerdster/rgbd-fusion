@@ -1,0 +1,1064 @@
+{
+  "date": "2026-11-27",
+  "scope": "New independent Python CPU reference. Same synthetic geometry with five noise seeds; six bounded original-input operational runs. No original solver or photographic accuracy comparison.",
+  "max_nfev": 100,
+  "source_sha256": {
+    "updated/src/rgbd_reference/geometry.py": "5744ccf03f1a0cae15959016798d79a2bcc7758ff13a106f224bda22be2dc60b",
+    "updated/src/rgbd_reference/io.py": "bd484480603848f5b426c35c679d8557f57d605f08a9f4f1ccf2c3d07bb57941",
+    "updated/src/rgbd_reference/solver.py": "75db2b2341c726c5f0f9562d4d055975d19d42d78d2558f50e09ff6a14635a1b",
+    "updated/src/rgbd_reference/synthetic.py": "fb0fed09dda7b22a40aa23894a6e4d71ac8164efc2a71272cd8ce2128a4bc0bb"
+  },
+  "synthetic_runs": [
+    {
+      "seed": 0,
+      "geometry": "same default48x40analytic surface and illumination; only noise seed varies",
+      "unit": "m",
+      "shape": [
+        40,
+        48
+      ],
+      "depth_dtype": "float64",
+      "rgb_dtype": "float64",
+      "valid_pixels": 1283,
+      "input_rmse": 0.012053052117151852,
+      "bilateral_rmse": 0.004336293255252827,
+      "refined_rmse": 0.002477417928405732,
+      "supplied_lighting": [
+        0.35,
+        -0.25,
+        -0.55,
+        0.22
+      ],
+      "metrics": {
+        "implementation": "new independent CPU reference; not the protected MATLAB solver",
+        "method": "diffuse",
+        "shape": [
+          40,
+          48
+        ],
+        "valid_pixels": 1283,
+        "normal_supported_pixels": 1283,
+        "depth_unit": "m",
+        "color_space": "linear",
+        "depth_normalization_scale": 1.0131009214331974,
+        "black_rgb_valid_pixels": 0,
+        "configuration": {
+          "bilateral_radius": 2,
+          "bilateral_spatial": 1.3,
+          "bilateral_range_fraction": 0.03,
+          "photometric_sigma": 0.025,
+          "depth_sigma_fraction": 0.02,
+          "smooth_sigma_fraction": 0.01,
+          "photometric_weight": 1.0,
+          "depth_weight": 1.0,
+          "smooth_weight": 0.03,
+          "max_relative_change": 0.2,
+          "max_nfev": 100,
+          "max_pixels": 10000,
+          "albedo_smoothing": 0.1,
+          "beta_smoothing": 1.0,
+          "beta_ridge": 10.0,
+          "material_maxiter": 500,
+          "color_sigma": 0.15,
+          "color_edge_squared": 0.05
+        },
+        "objective_initial": 10810.075817950374,
+        "objective_final": 426.3116533794157,
+        "optimizer_success": true,
+        "paper_reproduction": false,
+        "limits": [
+          "Aligned calibrated single RGB-D input is required; no registration or hole filling.",
+          "No protected-code equivalence, paper performance or real-time result is established.",
+          "Shape/albedo/lighting ambiguity, cast shadows and specularities can produce artifacts."
+        ],
+        "lighting_source": "supplied",
+        "lighting_design_rank": 4,
+        "optimizer_status": 2,
+        "optimizer_message": "`ftol` termination condition is satisfied.",
+        "nfev": 66,
+        "njev": 55,
+        "lighting_coefficients": [
+          0.35,
+          -0.25,
+          -0.55,
+          0.22
+        ],
+        "material_fit": {},
+        "elapsed_seconds": 0.43387383315712214,
+        "finite_positive_output": true
+      },
+      "checks": {
+        "finite_positive_valid_depths": true,
+        "zero_depth_outside_mask": true,
+        "normal_mask_subset_input_mask": true,
+        "finite_supported_normals": true,
+        "relative_change_bound": true,
+        "non_increasing_objective": true,
+        "finite_objective": true
+      },
+      "ratio_min_max": [
+        0.9652677585658758,
+        1.0486306252264137
+      ],
+      "valid_depth_min_max": [
+        0.9908832863091398,
+        1.0520557486996582
+      ],
+      "output_depth_sha256": "d5138dbc2360d362b0978f456c1e18a716fa256123f4cd433ce5a1e8a216f87d"
+    },
+    {
+      "seed": 1,
+      "geometry": "same default48x40analytic surface and illumination; only noise seed varies",
+      "unit": "m",
+      "shape": [
+        40,
+        48
+      ],
+      "depth_dtype": "float64",
+      "rgb_dtype": "float64",
+      "valid_pixels": 1283,
+      "input_rmse": 0.012354516148365278,
+      "bilateral_rmse": 0.004416169946928867,
+      "refined_rmse": 0.002096453481759829,
+      "supplied_lighting": [
+        0.35,
+        -0.25,
+        -0.55,
+        0.22
+      ],
+      "metrics": {
+        "implementation": "new independent CPU reference; not the protected MATLAB solver",
+        "method": "diffuse",
+        "shape": [
+          40,
+          48
+        ],
+        "valid_pixels": 1283,
+        "normal_supported_pixels": 1283,
+        "depth_unit": "m",
+        "color_space": "linear",
+        "depth_normalization_scale": 1.0121561661731135,
+        "black_rgb_valid_pixels": 0,
+        "configuration": {
+          "bilateral_radius": 2,
+          "bilateral_spatial": 1.3,
+          "bilateral_range_fraction": 0.03,
+          "photometric_sigma": 0.025,
+          "depth_sigma_fraction": 0.02,
+          "smooth_sigma_fraction": 0.01,
+          "photometric_weight": 1.0,
+          "depth_weight": 1.0,
+          "smooth_weight": 0.03,
+          "max_relative_change": 0.2,
+          "max_nfev": 100,
+          "max_pixels": 10000,
+          "albedo_smoothing": 0.1,
+          "beta_smoothing": 1.0,
+          "beta_ridge": 10.0,
+          "material_maxiter": 500,
+          "color_sigma": 0.15,
+          "color_edge_squared": 0.05
+        },
+        "objective_initial": 12086.175223956228,
+        "objective_final": 450.5163077041051,
+        "optimizer_success": true,
+        "paper_reproduction": false,
+        "limits": [
+          "Aligned calibrated single RGB-D input is required; no registration or hole filling.",
+          "No protected-code equivalence, paper performance or real-time result is established.",
+          "Shape/albedo/lighting ambiguity, cast shadows and specularities can produce artifacts."
+        ],
+        "lighting_source": "supplied",
+        "lighting_design_rank": 4,
+        "optimizer_status": 2,
+        "optimizer_message": "`ftol` termination condition is satisfied.",
+        "nfev": 25,
+        "njev": 20,
+        "lighting_coefficients": [
+          0.35,
+          -0.25,
+          -0.55,
+          0.22
+        ],
+        "material_fit": {},
+        "elapsed_seconds": 0.17115149996243417,
+        "finite_positive_output": true
+      },
+      "checks": {
+        "finite_positive_valid_depths": true,
+        "zero_depth_outside_mask": true,
+        "normal_mask_subset_input_mask": true,
+        "finite_supported_normals": true,
+        "relative_change_bound": true,
+        "non_increasing_objective": true,
+        "finite_objective": true
+      },
+      "ratio_min_max": [
+        0.961766199971144,
+        1.0417951117609356
+      ],
+      "valid_depth_min_max": [
+        0.9915682507620585,
+        1.0503163081630278
+      ],
+      "output_depth_sha256": "4fa9994207819f4fae30d3d146b9e27fa45ce1813858731f467f9f6ef0fb26da"
+    },
+    {
+      "seed": 2,
+      "geometry": "same default48x40analytic surface and illumination; only noise seed varies",
+      "unit": "m",
+      "shape": [
+        40,
+        48
+      ],
+      "depth_dtype": "float64",
+      "rgb_dtype": "float64",
+      "valid_pixels": 1283,
+      "input_rmse": 0.0121390422548325,
+      "bilateral_rmse": 0.0042404885667388335,
+      "refined_rmse": 0.002876271298116254,
+      "supplied_lighting": [
+        0.35,
+        -0.25,
+        -0.55,
+        0.22
+      ],
+      "metrics": {
+        "implementation": "new independent CPU reference; not the protected MATLAB solver",
+        "method": "diffuse",
+        "shape": [
+          40,
+          48
+        ],
+        "valid_pixels": 1283,
+        "normal_supported_pixels": 1283,
+        "depth_unit": "m",
+        "color_space": "linear",
+        "depth_normalization_scale": 1.0123441622455795,
+        "black_rgb_valid_pixels": 0,
+        "configuration": {
+          "bilateral_radius": 2,
+          "bilateral_spatial": 1.3,
+          "bilateral_range_fraction": 0.03,
+          "photometric_sigma": 0.025,
+          "depth_sigma_fraction": 0.02,
+          "smooth_sigma_fraction": 0.01,
+          "photometric_weight": 1.0,
+          "depth_weight": 1.0,
+          "smooth_weight": 0.03,
+          "max_relative_change": 0.2,
+          "max_nfev": 100,
+          "max_pixels": 10000,
+          "albedo_smoothing": 0.1,
+          "beta_smoothing": 1.0,
+          "beta_ridge": 10.0,
+          "material_maxiter": 500,
+          "color_sigma": 0.15,
+          "color_edge_squared": 0.05
+        },
+        "objective_initial": 10760.443468333982,
+        "objective_final": 426.90764809755495,
+        "optimizer_success": false,
+        "paper_reproduction": false,
+        "limits": [
+          "Aligned calibrated single RGB-D input is required; no registration or hole filling.",
+          "No protected-code equivalence, paper performance or real-time result is established.",
+          "Shape/albedo/lighting ambiguity, cast shadows and specularities can produce artifacts."
+        ],
+        "lighting_source": "supplied",
+        "lighting_design_rank": 4,
+        "optimizer_status": 0,
+        "optimizer_message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 100,
+        "njev": 88,
+        "lighting_coefficients": [
+          0.35,
+          -0.25,
+          -0.55,
+          0.22
+        ],
+        "material_fit": {},
+        "elapsed_seconds": 0.6432540421374142,
+        "finite_positive_output": true
+      },
+      "checks": {
+        "finite_positive_valid_depths": true,
+        "zero_depth_outside_mask": true,
+        "normal_mask_subset_input_mask": true,
+        "finite_supported_normals": true,
+        "relative_change_bound": true,
+        "non_increasing_objective": true,
+        "finite_objective": true
+      },
+      "ratio_min_max": [
+        0.9642738167539939,
+        1.0346142405632903
+      ],
+      "valid_depth_min_max": [
+        0.9854071692680726,
+        1.0500099098216296
+      ],
+      "output_depth_sha256": "8bc8c999ed467fe9814a20b4f6ef3052ab2005e3e413383030f5dfa2b45984bd"
+    },
+    {
+      "seed": 3,
+      "geometry": "same default48x40analytic surface and illumination; only noise seed varies",
+      "unit": "m",
+      "shape": [
+        40,
+        48
+      ],
+      "depth_dtype": "float64",
+      "rgb_dtype": "float64",
+      "valid_pixels": 1283,
+      "input_rmse": 0.011692305853092725,
+      "bilateral_rmse": 0.0041142994196234,
+      "refined_rmse": 0.0027433996552372365,
+      "supplied_lighting": [
+        0.35,
+        -0.25,
+        -0.55,
+        0.22
+      ],
+      "metrics": {
+        "implementation": "new independent CPU reference; not the protected MATLAB solver",
+        "method": "diffuse",
+        "shape": [
+          40,
+          48
+        ],
+        "valid_pixels": 1283,
+        "normal_supported_pixels": 1283,
+        "depth_unit": "m",
+        "color_space": "linear",
+        "depth_normalization_scale": 1.013679733837936,
+        "black_rgb_valid_pixels": 0,
+        "configuration": {
+          "bilateral_radius": 2,
+          "bilateral_spatial": 1.3,
+          "bilateral_range_fraction": 0.03,
+          "photometric_sigma": 0.025,
+          "depth_sigma_fraction": 0.02,
+          "smooth_sigma_fraction": 0.01,
+          "photometric_weight": 1.0,
+          "depth_weight": 1.0,
+          "smooth_weight": 0.03,
+          "max_relative_change": 0.2,
+          "max_nfev": 100,
+          "max_pixels": 10000,
+          "albedo_smoothing": 0.1,
+          "beta_smoothing": 1.0,
+          "beta_ridge": 10.0,
+          "material_maxiter": 500,
+          "color_sigma": 0.15,
+          "color_edge_squared": 0.05
+        },
+        "objective_initial": 11145.702819405811,
+        "objective_final": 403.82924945741973,
+        "optimizer_success": true,
+        "paper_reproduction": false,
+        "limits": [
+          "Aligned calibrated single RGB-D input is required; no registration or hole filling.",
+          "No protected-code equivalence, paper performance or real-time result is established.",
+          "Shape/albedo/lighting ambiguity, cast shadows and specularities can produce artifacts."
+        ],
+        "lighting_source": "supplied",
+        "lighting_design_rank": 4,
+        "optimizer_status": 2,
+        "optimizer_message": "`ftol` termination condition is satisfied.",
+        "nfev": 61,
+        "njev": 57,
+        "lighting_coefficients": [
+          0.35,
+          -0.25,
+          -0.55,
+          0.22
+        ],
+        "material_fit": {},
+        "elapsed_seconds": 0.44347195816226304,
+        "finite_positive_output": true
+      },
+      "checks": {
+        "finite_positive_valid_depths": true,
+        "zero_depth_outside_mask": true,
+        "normal_mask_subset_input_mask": true,
+        "finite_supported_normals": true,
+        "relative_change_bound": true,
+        "non_increasing_objective": true,
+        "finite_objective": true
+      },
+      "ratio_min_max": [
+        0.9655924577965843,
+        1.0373563600800029
+      ],
+      "valid_depth_min_max": [
+        0.9758125647233855,
+        1.0528037800486136
+      ],
+      "output_depth_sha256": "451f9a45806ac422890edf09a291d4e84a5acaa72002b3952fd435233e481b7f"
+    },
+    {
+      "seed": 4,
+      "geometry": "same default48x40analytic surface and illumination; only noise seed varies",
+      "unit": "m",
+      "shape": [
+        40,
+        48
+      ],
+      "depth_dtype": "float64",
+      "rgb_dtype": "float64",
+      "valid_pixels": 1283,
+      "input_rmse": 0.012035117986928818,
+      "bilateral_rmse": 0.004113513817739972,
+      "refined_rmse": 0.0023495932067750525,
+      "supplied_lighting": [
+        0.35,
+        -0.25,
+        -0.55,
+        0.22
+      ],
+      "metrics": {
+        "implementation": "new independent CPU reference; not the protected MATLAB solver",
+        "method": "diffuse",
+        "shape": [
+          40,
+          48
+        ],
+        "valid_pixels": 1283,
+        "normal_supported_pixels": 1283,
+        "depth_unit": "m",
+        "color_space": "linear",
+        "depth_normalization_scale": 1.0136340578611323,
+        "black_rgb_valid_pixels": 0,
+        "configuration": {
+          "bilateral_radius": 2,
+          "bilateral_spatial": 1.3,
+          "bilateral_range_fraction": 0.03,
+          "photometric_sigma": 0.025,
+          "depth_sigma_fraction": 0.02,
+          "smooth_sigma_fraction": 0.01,
+          "photometric_weight": 1.0,
+          "depth_weight": 1.0,
+          "smooth_weight": 0.03,
+          "max_relative_change": 0.2,
+          "max_nfev": 100,
+          "max_pixels": 10000,
+          "albedo_smoothing": 0.1,
+          "beta_smoothing": 1.0,
+          "beta_ridge": 10.0,
+          "material_maxiter": 500,
+          "color_sigma": 0.15,
+          "color_edge_squared": 0.05
+        },
+        "objective_initial": 12160.882804619867,
+        "objective_final": 423.98346307885623,
+        "optimizer_success": true,
+        "paper_reproduction": false,
+        "limits": [
+          "Aligned calibrated single RGB-D input is required; no registration or hole filling.",
+          "No protected-code equivalence, paper performance or real-time result is established.",
+          "Shape/albedo/lighting ambiguity, cast shadows and specularities can produce artifacts."
+        ],
+        "lighting_source": "supplied",
+        "lighting_design_rank": 4,
+        "optimizer_status": 2,
+        "optimizer_message": "`ftol` termination condition is satisfied.",
+        "nfev": 77,
+        "njev": 69,
+        "lighting_coefficients": [
+          0.35,
+          -0.25,
+          -0.55,
+          0.22
+        ],
+        "material_fit": {},
+        "elapsed_seconds": 0.5358514161780477,
+        "finite_positive_output": true
+      },
+      "checks": {
+        "finite_positive_valid_depths": true,
+        "zero_depth_outside_mask": true,
+        "normal_mask_subset_input_mask": true,
+        "finite_supported_normals": true,
+        "relative_change_bound": true,
+        "non_increasing_objective": true,
+        "finite_objective": true
+      },
+      "ratio_min_max": [
+        0.9637158030425742,
+        1.0399774225233052
+      ],
+      "valid_depth_min_max": [
+        0.9843534470412617,
+        1.049472406031703
+      ],
+      "output_depth_sha256": "823ee0a03fada3b6b336554e5a5bbade0912b0da7614e7df3f1b2a1e9d554837"
+    }
+  ],
+  "author_sample_runs": [
+    {
+      "scene": "cheeseburger",
+      "method": "bilateral",
+      "stride": 8,
+      "shape": [
+        64,
+        64
+      ],
+      "depth_dtype": "float64",
+      "rgb_dtype": "float64",
+      "valid_pixels": 1629,
+      "color_space": "srgb",
+      "principal_point_origin": "explicit zero-based convention; original metadata does not establish pixel origin",
+      "unit": "original input depth units (unspecified)",
+      "accuracy_metrics": null,
+      "scope": "No refined ground truth or originalsolver output supplied. These are new-reference consistency/progress checks using an explicit object-ROI domain, which differs from the visible original rendering-only mask use.",
+      "median_absolute_depth_change": 1.215803664615862,
+      "max_absolute_depth_change": 8.749066228622326,
+      "metrics": {
+        "implementation": "new independent CPU reference; not the protected MATLAB solver",
+        "method": "bilateral",
+        "shape": [
+          64,
+          64
+        ],
+        "valid_pixels": 1629,
+        "normal_supported_pixels": 1628,
+        "depth_unit": "original input depth units (unspecified)",
+        "color_space": "srgb",
+        "depth_normalization_scale": 413.5231058490589,
+        "black_rgb_valid_pixels": 1,
+        "configuration": {
+          "bilateral_radius": 2,
+          "bilateral_spatial": 1.3,
+          "bilateral_range_fraction": 0.03,
+          "photometric_sigma": 0.025,
+          "depth_sigma_fraction": 0.02,
+          "smooth_sigma_fraction": 0.01,
+          "photometric_weight": 1.0,
+          "depth_weight": 1.0,
+          "smooth_weight": 0.03,
+          "max_relative_change": 0.2,
+          "max_nfev": 100,
+          "max_pixels": 10000,
+          "albedo_smoothing": 0.1,
+          "beta_smoothing": 1.0,
+          "beta_ridge": 10.0,
+          "material_maxiter": 500,
+          "color_sigma": 0.15,
+          "color_edge_squared": 0.05
+        },
+        "objective_initial": null,
+        "objective_final": null,
+        "optimizer_success": null,
+        "paper_reproduction": false,
+        "limits": [
+          "Aligned calibrated single RGB-D input is required; no registration or hole filling.",
+          "No protected-code equivalence, paper performance or real-time result is established.",
+          "Shape/albedo/lighting ambiguity, cast shadows and specularities can produce artifacts."
+        ],
+        "elapsed_seconds": 0.00991737493313849,
+        "finite_positive_output": true
+      },
+      "checks": {
+        "finite_positive_valid_depths": true,
+        "zero_depth_outside_mask": true,
+        "normal_mask_subset_input_mask": true,
+        "finite_supported_normals": true
+      },
+      "ratio_min_max": [
+        0.9789993744724065,
+        1.0119876533431034
+      ],
+      "valid_depth_min_max": [
+        402.0650489354049,
+        451.40963744046604
+      ],
+      "output_depth_sha256": "b63543b4935a2a6efb8b7f32219754494ac70b3262157bf2a6204caef6e6cb32"
+    },
+    {
+      "scene": "cheeseburger",
+      "method": "diffuse",
+      "stride": 8,
+      "shape": [
+        64,
+        64
+      ],
+      "depth_dtype": "float64",
+      "rgb_dtype": "float64",
+      "valid_pixels": 1629,
+      "color_space": "srgb",
+      "principal_point_origin": "explicit zero-based convention; original metadata does not establish pixel origin",
+      "unit": "original input depth units (unspecified)",
+      "accuracy_metrics": null,
+      "scope": "No refined ground truth or originalsolver output supplied. These are new-reference consistency/progress checks using an explicit object-ROI domain, which differs from the visible original rendering-only mask use.",
+      "median_absolute_depth_change": 4.167832620699073,
+      "max_absolute_depth_change": 25.737326093536694,
+      "metrics": {
+        "implementation": "new independent CPU reference; not the protected MATLAB solver",
+        "method": "diffuse",
+        "shape": [
+          64,
+          64
+        ],
+        "valid_pixels": 1629,
+        "normal_supported_pixels": 1628,
+        "depth_unit": "original input depth units (unspecified)",
+        "color_space": "srgb",
+        "depth_normalization_scale": 413.5231058490589,
+        "black_rgb_valid_pixels": 1,
+        "configuration": {
+          "bilateral_radius": 2,
+          "bilateral_spatial": 1.3,
+          "bilateral_range_fraction": 0.03,
+          "photometric_sigma": 0.025,
+          "depth_sigma_fraction": 0.02,
+          "smooth_sigma_fraction": 0.01,
+          "photometric_weight": 1.0,
+          "depth_weight": 1.0,
+          "smooth_weight": 0.03,
+          "max_relative_change": 0.2,
+          "max_nfev": 100,
+          "max_pixels": 10000,
+          "albedo_smoothing": 0.1,
+          "beta_smoothing": 1.0,
+          "beta_ridge": 10.0,
+          "material_maxiter": 500,
+          "color_sigma": 0.15,
+          "color_edge_squared": 0.05
+        },
+        "objective_initial": 16724.02088650716,
+        "objective_final": 7238.3481906921525,
+        "optimizer_success": false,
+        "paper_reproduction": false,
+        "limits": [
+          "Aligned calibrated single RGB-D input is required; no registration or hole filling.",
+          "No protected-code equivalence, paper performance or real-time result is established.",
+          "Shape/albedo/lighting ambiguity, cast shadows and specularities can produce artifacts."
+        ],
+        "lighting_source": "estimated first-order SH",
+        "lighting_design_rank": 4,
+        "optimizer_status": 0,
+        "optimizer_message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 100,
+        "njev": 95,
+        "lighting_coefficients": [
+          0.1283200092046422,
+          -0.023188164391792995,
+          0.015288769752267362,
+          0.11597600132477331
+        ],
+        "material_fit": {},
+        "elapsed_seconds": 0.3505105839576572,
+        "finite_positive_output": true
+      },
+      "checks": {
+        "finite_positive_valid_depths": true,
+        "zero_depth_outside_mask": true,
+        "normal_mask_subset_input_mask": true,
+        "finite_supported_normals": true,
+        "relative_change_bound": true,
+        "non_increasing_objective": true,
+        "finite_objective": true
+      },
+      "ratio_min_max": [
+        0.9388317783277512,
+        1.0584510797713262
+      ],
+      "valid_depth_min_max": [
+        384.3347480657166,
+        459.09106289681444
+      ],
+      "output_depth_sha256": "983787e0d82b992f04704b2390f4178b267f43489547a0dd823e3e58e53d3d2f"
+    },
+    {
+      "scene": "cheeseburger",
+      "method": "piecewise",
+      "stride": 8,
+      "shape": [
+        64,
+        64
+      ],
+      "depth_dtype": "float64",
+      "rgb_dtype": "float64",
+      "valid_pixels": 1629,
+      "color_space": "srgb",
+      "principal_point_origin": "explicit zero-based convention; original metadata does not establish pixel origin",
+      "unit": "original input depth units (unspecified)",
+      "accuracy_metrics": null,
+      "scope": "No refined ground truth or originalsolver output supplied. These are new-reference consistency/progress checks using an explicit object-ROI domain, which differs from the visible original rendering-only mask use.",
+      "median_absolute_depth_change": 1.2841709393079555,
+      "max_absolute_depth_change": 13.765606719031894,
+      "metrics": {
+        "implementation": "new independent CPU reference; not the protected MATLAB solver",
+        "method": "piecewise",
+        "shape": [
+          64,
+          64
+        ],
+        "valid_pixels": 1629,
+        "normal_supported_pixels": 1628,
+        "depth_unit": "original input depth units (unspecified)",
+        "color_space": "srgb",
+        "depth_normalization_scale": 413.5231058490589,
+        "black_rgb_valid_pixels": 1,
+        "configuration": {
+          "bilateral_radius": 2,
+          "bilateral_spatial": 1.3,
+          "bilateral_range_fraction": 0.03,
+          "photometric_sigma": 0.025,
+          "depth_sigma_fraction": 0.02,
+          "smooth_sigma_fraction": 0.01,
+          "photometric_weight": 1.0,
+          "depth_weight": 1.0,
+          "smooth_weight": 0.03,
+          "max_relative_change": 0.2,
+          "max_nfev": 100,
+          "max_pixels": 10000,
+          "albedo_smoothing": 0.1,
+          "beta_smoothing": 1.0,
+          "beta_ridge": 10.0,
+          "material_maxiter": 500,
+          "color_sigma": 0.15,
+          "color_edge_squared": 0.05
+        },
+        "objective_initial": 901.6830150357791,
+        "objective_final": 184.9227788729605,
+        "optimizer_success": true,
+        "paper_reproduction": false,
+        "limits": [
+          "Aligned calibrated single RGB-D input is required; no registration or hole filling.",
+          "No protected-code equivalence, paper performance or real-time result is established.",
+          "Shape/albedo/lighting ambiguity, cast shadows and specularities can produce artifacts.",
+          "A material LSQR fit reached an iteration or conditioning limit; material estimates remain unresolved independently of depth-optimizer status."
+        ],
+        "lighting_source": "estimated first-order SH",
+        "lighting_design_rank": 4,
+        "material_fit_success": false,
+        "optimizer_status": 2,
+        "optimizer_message": "`ftol` termination condition is satisfied.",
+        "nfev": 78,
+        "njev": 66,
+        "lighting_coefficients": [
+          0.1283200092046422,
+          -0.023188164391792995,
+          0.015288769752267362,
+          0.11597600132477331
+        ],
+        "material_fit": {
+          "material_fit_success": false,
+          "albedo_clamped_pixels": 3,
+          "albedo_lsqr_stop": 7,
+          "albedo_lsqr_iterations": 500,
+          "albedo_residual_norm": 0.9027660149437228,
+          "albedo_normal_residual_norm": 0.0005062133263340898,
+          "beta_lsqr_stop": 2,
+          "beta_lsqr_iterations": 21,
+          "beta_residual_norm": 0.7218127233458926,
+          "beta_normal_residual_norm": 1.4823078385638905e-08
+        },
+        "elapsed_seconds": 0.5547395418398082,
+        "finite_positive_output": true
+      },
+      "checks": {
+        "finite_positive_valid_depths": true,
+        "zero_depth_outside_mask": true,
+        "normal_mask_subset_input_mask": true,
+        "finite_supported_normals": true,
+        "relative_change_bound": true,
+        "non_increasing_objective": true,
+        "finite_objective": true
+      },
+      "ratio_min_max": [
+        0.9692434326703167,
+        1.018064042167086
+      ],
+      "valid_depth_min_max": [
+        400.0175008465532,
+        454.29503205300915
+      ],
+      "output_depth_sha256": "91fbf390631efae9f9a7eec876f9f566c093488ef1a81b818a94633b5ad1d134"
+    },
+    {
+      "scene": "mannequin",
+      "method": "bilateral",
+      "stride": 8,
+      "shape": [
+        60,
+        80
+      ],
+      "depth_dtype": "float64",
+      "rgb_dtype": "float64",
+      "valid_pixels": 1207,
+      "color_space": "srgb",
+      "principal_point_origin": "explicit zero-based convention; original metadata does not establish pixel origin",
+      "unit": "original input depth units (unspecified)",
+      "accuracy_metrics": null,
+      "scope": "No refined ground truth or originalsolver output supplied. These are new-reference consistency/progress checks using an explicit object-ROI domain, which differs from the visible original rendering-only mask use.",
+      "median_absolute_depth_change": 0.6971274641933292,
+      "max_absolute_depth_change": 8.191659401084962,
+      "metrics": {
+        "implementation": "new independent CPU reference; not the protected MATLAB solver",
+        "method": "bilateral",
+        "shape": [
+          60,
+          80
+        ],
+        "valid_pixels": 1207,
+        "normal_supported_pixels": 1195,
+        "depth_unit": "original input depth units (unspecified)",
+        "color_space": "srgb",
+        "depth_normalization_scale": 340.0,
+        "black_rgb_valid_pixels": 315,
+        "configuration": {
+          "bilateral_radius": 2,
+          "bilateral_spatial": 1.3,
+          "bilateral_range_fraction": 0.03,
+          "photometric_sigma": 0.025,
+          "depth_sigma_fraction": 0.02,
+          "smooth_sigma_fraction": 0.01,
+          "photometric_weight": 1.0,
+          "depth_weight": 1.0,
+          "smooth_weight": 0.03,
+          "max_relative_change": 0.2,
+          "max_nfev": 100,
+          "max_pixels": 10000,
+          "albedo_smoothing": 0.1,
+          "beta_smoothing": 1.0,
+          "beta_ridge": 10.0,
+          "material_maxiter": 500,
+          "color_sigma": 0.15,
+          "color_edge_squared": 0.05
+        },
+        "objective_initial": null,
+        "objective_final": null,
+        "optimizer_success": null,
+        "paper_reproduction": false,
+        "limits": [
+          "Aligned calibrated single RGB-D input is required; no registration or hole filling.",
+          "No protected-code equivalence, paper performance or real-time result is established.",
+          "Shape/albedo/lighting ambiguity, cast shadows and specularities can produce artifacts."
+        ],
+        "elapsed_seconds": 0.00819050008431077,
+        "finite_positive_output": true
+      },
+      "checks": {
+        "finite_positive_valid_depths": true,
+        "zero_depth_outside_mask": true,
+        "normal_mask_subset_input_mask": true,
+        "finite_supported_normals": true
+      },
+      "ratio_min_max": [
+        0.9775570975312741,
+        1.012098877929601
+      ],
+      "valid_depth_min_max": [
+        299.4964632512225,
+        501.64587533935077
+      ],
+      "output_depth_sha256": "e24a407ace9ffeec4f84538f4409db4195f913d77852e623770e927cf293735f"
+    },
+    {
+      "scene": "mannequin",
+      "method": "diffuse",
+      "stride": 8,
+      "shape": [
+        60,
+        80
+      ],
+      "depth_dtype": "float64",
+      "rgb_dtype": "float64",
+      "valid_pixels": 1207,
+      "color_space": "srgb",
+      "principal_point_origin": "explicit zero-based convention; original metadata does not establish pixel origin",
+      "unit": "original input depth units (unspecified)",
+      "accuracy_metrics": null,
+      "scope": "No refined ground truth or originalsolver output supplied. These are new-reference consistency/progress checks using an explicit object-ROI domain, which differs from the visible original rendering-only mask use.",
+      "median_absolute_depth_change": 3.3672940886453375,
+      "max_absolute_depth_change": 35.01213947123921,
+      "metrics": {
+        "implementation": "new independent CPU reference; not the protected MATLAB solver",
+        "method": "diffuse",
+        "shape": [
+          60,
+          80
+        ],
+        "valid_pixels": 1207,
+        "normal_supported_pixels": 1195,
+        "depth_unit": "original input depth units (unspecified)",
+        "color_space": "srgb",
+        "depth_normalization_scale": 340.0,
+        "black_rgb_valid_pixels": 315,
+        "configuration": {
+          "bilateral_radius": 2,
+          "bilateral_spatial": 1.3,
+          "bilateral_range_fraction": 0.03,
+          "photometric_sigma": 0.025,
+          "depth_sigma_fraction": 0.02,
+          "smooth_sigma_fraction": 0.01,
+          "photometric_weight": 1.0,
+          "depth_weight": 1.0,
+          "smooth_weight": 0.03,
+          "max_relative_change": 0.2,
+          "max_nfev": 100,
+          "max_pixels": 10000,
+          "albedo_smoothing": 0.1,
+          "beta_smoothing": 1.0,
+          "beta_ridge": 10.0,
+          "material_maxiter": 500,
+          "color_sigma": 0.15,
+          "color_edge_squared": 0.05
+        },
+        "objective_initial": 19941.53751085553,
+        "objective_final": 4728.970526593166,
+        "optimizer_success": false,
+        "paper_reproduction": false,
+        "limits": [
+          "Aligned calibrated single RGB-D input is required; no registration or hole filling.",
+          "No protected-code equivalence, paper performance or real-time result is established.",
+          "Shape/albedo/lighting ambiguity, cast shadows and specularities can produce artifacts."
+        ],
+        "lighting_source": "estimated first-order SH",
+        "lighting_design_rank": 4,
+        "optimizer_status": 0,
+        "optimizer_message": "The maximum number of function evaluations is exceeded.",
+        "nfev": 100,
+        "njev": 89,
+        "lighting_coefficients": [
+          -0.03126369026547261,
+          -0.13867244860335448,
+          0.21959505166764282,
+          0.2548802928947173
+        ],
+        "material_fit": {},
+        "elapsed_seconds": 0.3201477499678731,
+        "finite_positive_output": true
+      },
+      "checks": {
+        "finite_positive_valid_depths": true,
+        "zero_depth_outside_mask": true,
+        "normal_mask_subset_input_mask": true,
+        "finite_supported_normals": true,
+        "relative_change_bound": true,
+        "non_increasing_objective": true,
+        "finite_objective": true
+      },
+      "ratio_min_max": [
+        0.9308060484758118,
+        1.0740276869899754
+      ],
+      "valid_depth_min_max": [
+        289.8590730802384,
+        536.3134390457955
+      ],
+      "output_depth_sha256": "233858cae38a45fffe129f27ecf20b8c5939dda640c0d4ec59b487ecd80c473e"
+    },
+    {
+      "scene": "mannequin",
+      "method": "piecewise",
+      "stride": 8,
+      "shape": [
+        60,
+        80
+      ],
+      "depth_dtype": "float64",
+      "rgb_dtype": "float64",
+      "valid_pixels": 1207,
+      "color_space": "srgb",
+      "principal_point_origin": "explicit zero-based convention; original metadata does not establish pixel origin",
+      "unit": "original input depth units (unspecified)",
+      "accuracy_metrics": null,
+      "scope": "No refined ground truth or originalsolver output supplied. These are new-reference consistency/progress checks using an explicit object-ROI domain, which differs from the visible original rendering-only mask use.",
+      "median_absolute_depth_change": 0.7679662118932811,
+      "max_absolute_depth_change": 8.621135620856705,
+      "metrics": {
+        "implementation": "new independent CPU reference; not the protected MATLAB solver",
+        "method": "piecewise",
+        "shape": [
+          60,
+          80
+        ],
+        "valid_pixels": 1207,
+        "normal_supported_pixels": 1195,
+        "depth_unit": "original input depth units (unspecified)",
+        "color_space": "srgb",
+        "depth_normalization_scale": 340.0,
+        "black_rgb_valid_pixels": 315,
+        "configuration": {
+          "bilateral_radius": 2,
+          "bilateral_spatial": 1.3,
+          "bilateral_range_fraction": 0.03,
+          "photometric_sigma": 0.025,
+          "depth_sigma_fraction": 0.02,
+          "smooth_sigma_fraction": 0.01,
+          "photometric_weight": 1.0,
+          "depth_weight": 1.0,
+          "smooth_weight": 0.03,
+          "max_relative_change": 0.2,
+          "max_nfev": 100,
+          "max_pixels": 10000,
+          "albedo_smoothing": 0.1,
+          "beta_smoothing": 1.0,
+          "beta_ridge": 10.0,
+          "material_maxiter": 500,
+          "color_sigma": 0.15,
+          "color_edge_squared": 0.05
+        },
+        "objective_initial": 1001.7167914918692,
+        "objective_final": 164.9170298005926,
+        "optimizer_success": true,
+        "paper_reproduction": false,
+        "limits": [
+          "Aligned calibrated single RGB-D input is required; no registration or hole filling.",
+          "No protected-code equivalence, paper performance or real-time result is established.",
+          "Shape/albedo/lighting ambiguity, cast shadows and specularities can produce artifacts.",
+          "A material LSQR fit reached an iteration or conditioning limit; material estimates remain unresolved independently of depth-optimizer status."
+        ],
+        "lighting_source": "estimated first-order SH",
+        "lighting_design_rank": 4,
+        "material_fit_success": false,
+        "optimizer_status": 2,
+        "optimizer_message": "`ftol` termination condition is satisfied.",
+        "nfev": 18,
+        "njev": 18,
+        "lighting_coefficients": [
+          -0.03126369026547261,
+          -0.13867244860335448,
+          0.21959505166764282,
+          0.2548802928947173
+        ],
+        "material_fit": {
+          "material_fit_success": false,
+          "albedo_clamped_pixels": 322,
+          "albedo_lsqr_stop": 7,
+          "albedo_lsqr_iterations": 500,
+          "albedo_residual_norm": 0.9243761572495808,
+          "albedo_normal_residual_norm": 1.8160262995214446e-07,
+          "beta_lsqr_stop": 2,
+          "beta_lsqr_iterations": 21,
+          "beta_residual_norm": 0.7847055489860102,
+          "beta_normal_residual_norm": 1.0462019526098563e-08
+        },
+        "elapsed_seconds": 0.14443066692911088,
+        "finite_positive_output": true
+      },
+      "checks": {
+        "finite_positive_valid_depths": true,
+        "zero_depth_outside_mask": true,
+        "normal_mask_subset_input_mask": true,
+        "finite_supported_normals": true,
+        "relative_change_bound": true,
+        "non_increasing_objective": true,
+        "finite_objective": true
+      },
+      "ratio_min_max": [
+        0.9756465095456025,
+        1.0213984341465647
+      ],
+      "valid_depth_min_max": [
+        295.9110435530128,
+        504.1470103391299
+      ],
+      "output_depth_sha256": "33f9f5e938e8c0c842e0ad4df739be7dcc2c484b35a317801e5ca9a3ff8f5ca9"
+    }
+  ]
+}
